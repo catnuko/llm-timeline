@@ -1,9 +1,9 @@
 name: Collect
 
 on:
-  schedule:
-    # 每周一 09:30 Asia/Shanghai（UTC 01:30）
-    - cron: '30 1 * * 1'
+  # 项目已于 2026-12-08 归档，每周自动采集已关闭；仅保留手动触发
+  # schedule:
+  #   - cron: '30 1 * * 1'
   workflow_dispatch:
 
 permissions:

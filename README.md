@@ -1,5 +1,7 @@
 # LLM Timeline · 大模型时间线
 
+> **Archived — 2026-12-08.** This project is no longer maintained. The repository is read-only, the weekly auto-collect workflow is switched off, and the dataset is frozen at 183 releases (2023.01 → 2026.11). The live page stays online as a read-only snapshot.
+
 A horizontal timeline of large-language-model releases, 2023.01 → 2026.11. Open-weight models sit above the axis on a warm wash, closed-source models below on a cool one: 183 curated releases, drawn against a monthly scale, scrolled sideways.
 
 **[Open the live timeline →](https://llm-timeline-amber.vercel.app/)** · [简体中文 README](README.zh-CN.md)
